@@ -100,6 +100,7 @@ const Navbar = () => {
   const navLinks = getNavLinks();
 
   return (
+    <>
     <nav style={{
       position: 'sticky', top: 0, zIndex: 50,
       background: 'rgba(15, 23, 42, 0.95)',
@@ -410,6 +411,7 @@ const Navbar = () => {
       </AnimatePresence>
     </nav>
     <AIShoppingAssistant isOpen={aiOpen} onClose={() => setAiOpen(false)} />
+    </>
   );
 };
 
